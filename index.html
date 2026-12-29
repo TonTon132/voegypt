@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>أصوات مصر - Voices of Egypt</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="styles.css"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;600;700;900&family=Special+Elite&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ══ NAV ══════════════════════════════════════════════════ -->
+<nav>
+  <div class="nav-logo">
+    <span class="ar">أصوات مصر</span>
+    <span class="en">Voices of Egypt</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home');return false">الرئيسية</a></li>
+    <li><a href="#" onclick="showPage('stories');return false">الحكايات</a></li>
+    <li><a href="#" onclick="showPage('team');return false">الفريق</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════════════════════════════════════════════════════
+     HOME PAGE
+══════════════════════════════════════════════════════════════ -->
+<div id="home" class="page active">
+
+<!-- ─── HERO MOODBOARD ─────────────────────────────────── -->
+<div class="hero-collage">
+
+  <!-- warm glows -->
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+  <div class="glow g3"></div>
+
+  <!-- faded big BG text -->
+  <div class="bg-text">أصوات</div>
+
+  <!-- ═══ SVG STREET LAMP LEFT ═══════════════════════════ -->
+  <div class="float-item fi-lamp1">
+    <svg width="60" height="200" viewBox="0 0 60 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- pole -->
+      <rect x="27" y="80" width="6" height="120" fill="#c4861e" opacity=".8"/>
+      <!-- arm -->
+      <path d="M30 80 Q30 50 10 45" stroke="#c4861e" stroke-width="4" fill="none" opacity=".8"/>
+      <!-- lamp housing -->
+      <ellipse cx="10" cy="40" rx="14" ry="6" fill="#d4966b" opacity=".9"/>
+      <rect x="2" y="35" width="16" height="22" rx="2" fill="#2c1e0a" opacity=".95"/>
+      <!-- glow inside lamp -->
+      <ellipse cx="10" cy="46" rx="7" ry="3" fill="#f5c842" opacity=".7"/>
+      <!-- glow halo -->
+      <ellipse cx="10" cy="44" rx="18" ry="10" fill="#f5c842" opacity=".08"/>
+      <!-- base -->
+      <rect x="22" y="196" width="16" height="4" rx="2" fill="#c4861e" opacity=".6"/>
+    </svg>
+  </div>
+
+  <!-- ═══ SVG STREET LAMP RIGHT ══════════════════════════ -->
+  <div class="float-item fi-lamp2">
+    <svg width="60" height="200" viewBox="0 0 60 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="27" y="80" width="6" height="120" fill="#c4861e" opacity=".8"/>
+      <path d="M30 80 Q30 50 50 45" stroke="#c4861e" stroke-width="4" fill="none" opacity=".8"/>
+      <ellipse cx="50" cy="40" rx="14" ry="6" fill="#d4966b" opacity=".9"/>
+      <rect x="42" y="35" width="16" height="22" rx="2" fill="#2c1e0a" opacity=".95"/>
+      <ellipse cx="50" cy="46" rx="7" ry="3" fill="#f5c842" opacity=".7"/>
+      <ellipse cx="50" cy="44" rx="18" ry="10" fill="#f5c842" opacity=".08"/>
+      <rect x="22" y="196" width="16" height="4" rx="2" fill="#c4861e" opacity=".6"/>
+    </svg>
+  </div>
+
+  <!-- ═══ OLD CAIRO BUILDING silhouette ══════════════════ -->
+  <div class="float-item fi-building">
+    <svg width="900" height="300" viewBox="0 0 900 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Building 1 - tall ornate -->
+      <rect x="50" y="80" width="80" height="220" fill="#1a1208"/>
+      <rect x="45" y="75" width="90" height="12" fill="#2c1e0a"/><!-- cornice -->
+      <rect x="60" y="95" width="15" height="20" fill="#0a0806"/><rect x="80" y="95" width="15" height="20" fill="#0a0806"/><rect x="100" y="95" width="15" height="20" fill="#0a0806"/>
+      <rect x="60" y="125" width="15" height="20" fill="#0a0806"/><rect x="80" y="125" width="15" height="20" fill="#0a0806"/><rect x="100" y="125" width="15" height="20" fill="#0a0806"/>
+      <rect x="60" y="155" width="15" height="20" fill="#0a0806"/><rect x="80" y="155" width="15" height="20" fill="#0a0806"/><rect x="100" y="155" width="15" height="20" fill="#0a0806"/>
+      <!-- arch door -->
+      <rect x="77" y="265" width="26" height="35" fill="#0a0806"/>
+      <ellipse cx="90" cy="265" rx="13" ry="8" fill="#0a0806"/>
+      <!-- Building 2 wider -->
+      <rect x="150" y="120" width="120" height="180" fill="#1f1812"/>
+      <rect x="145" y="115" width="130" height="10" fill="#2c1e0a"/>
+      <rect x="160" y="130" width="18" height="25" fill="#0d0a06"/><rect x="190" y="130" width="18" height="25" fill="#0d0a06"/><rect x="222" y="130" width="18" height="25" fill="#0d0a06"/>
+      <rect x="160" y="165" width="18" height="25" fill="#0d0a06"/><rect x="190" y="165" width="18" height="25" fill="#0d0a06"/><rect x="222" y="165" width="18" height="25" fill="#0d0a06"/>
+      <rect x="160" y="200" width="18" height="25" fill="#0d0a06"/><rect x="190" y="200" width="18" height="25" fill="#0d0a06"/><rect x="222" y="200" width="18" height="25" fill="#0d0a06"/>
+      <!-- minaret -->
+      <rect x="255" y="40" width="18" height="260" fill="#1a1208"/>
+      <ellipse cx="264" cy="38" rx="10" ry="14" fill="#2c1e0a"/>
+      <ellipse cx="264" cy="26" rx="5" ry="8" fill="#1a1208"/>
+      <!-- Building 3 right -->
+      <rect x="600" y="100" width="100" height="200" fill="#1a1208"/>
+      <rect x="595" y="95" width="110" height="12" fill="#2c1e0a"/>
+      <rect x="610" y="110" width="16" height="22" fill="#0a0806"/><rect x="638" y="110" width="16" height="22" fill="#0a0806"/><rect x="668" y="110" width="16" height="22" fill="#0a0806"/>
+      <rect x="610" y="145" width="16" height="22" fill="#0a0806"/><rect x="638" y="145" width="16" height="22" fill="#0a0806"/><rect x="668" y="145" width="16" height="22" fill="#0a0806"/>
+      <rect x="610" y="180" width="16" height="22" fill="#0a0806"/><rect x="638" y="180" width="16" height="22" fill="#0a0806"/><rect x="668" y="180" width="16" height="22" fill="#0a0806"/>
+      <!-- Building 4 shorter right -->
+      <rect x="720" y="150" width="140" height="150" fill="#1f1812"/>
+      <rect x="715" y="145" width="150" height="10" fill="#2c1e0a"/>
+      <rect x="730" y="160" width="20" height="28" fill="#0d0a06"/><rect x="760" y="160" width="20" height="28" fill="#0d0a06"/><rect x="795" y="160" width="20" height="28" fill="#0d0a06"/><rect x="830" y="160" width="20" height="28" fill="#0d0a06"/>
+      <rect x="730" y="198" width="20" height="28" fill="#0d0a06"/><rect x="760" y="198" width="20" height="28" fill="#0d0a06"/><rect x="795" y="198" width="20" height="28" fill="#0d0a06"/><rect x="830" y="198" width="20" height="28" fill="#0d0a06"/>
+      <!-- ground line -->
+      <rect x="0" y="298" width="900" height="2" fill="#2c1e0a" opacity=".5"/>
+    </svg>
+  </div>
+
+  <!-- ═══ عربية فول CART ════════════════════════════════ -->
+  <div class="float-item fi-fool">
+    <svg width="160" height="130" viewBox="0 0 160 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- wheels -->
+      <circle cx="30" cy="110" r="18" fill="#3a2a14" stroke="#c4861e" stroke-width="3"/>
+      <circle cx="30" cy="110" r="8" fill="#2c1e0a"/>
+      <circle cx="130" cy="110" r="18" fill="#3a2a14" stroke="#c4861e" stroke-width="3"/>
+      <circle cx="130" cy="110" r="8" fill="#2c1e0a"/>
+      <!-- cart body -->
+      <rect x="12" y="60" width="136" height="55" rx="4" fill="#5c3a1a" stroke="#c4861e" stroke-width="2"/>
+      <!-- cart top / pot area -->
+      <rect x="20" y="40" width="120" height="28" rx="4" fill="#4a2e0e" stroke="#c4861e" stroke-width="2"/>
+      <!-- big pot -->
+      <ellipse cx="80" cy="38" rx="38" ry="12" fill="#2c1e0a" stroke="#c4861e" stroke-width="2"/>
+      <ellipse cx="80" cy="38" rx="30" ry="8" fill="#3a2510"/>
+      <!-- steam wisps -->
+      <path d="M65 30 Q62 22 67 16 Q72 10 68 4" stroke="#f5c842" stroke-width="1.5" fill="none" opacity=".5" stroke-linecap="round"/>
+      <path d="M80 28 Q77 18 82 12 Q87 6 82 0" stroke="#f5c842" stroke-width="1.5" fill="none" opacity=".5" stroke-linecap="round"/>
+      <path d="M95 30 Q98 20 93 14 Q88 8 94 2" stroke="#f5c842" stroke-width="1.5" fill="none" opacity=".5" stroke-linecap="round"/>
+      <!-- shelves / items on cart -->
+      <rect x="20" y="72" width="30" height="8" rx="2" fill="#7a5c2a"/>
+      <rect x="58" y="72" width="30" height="8" rx="2" fill="#7a5c2a"/>
+      <rect x="96" y="72" width="30" height="8" rx="2" fill="#7a5c2a"/>
+      <!-- sign -->
+      <rect x="45" y="50" width="70" height="14" rx="2" fill="#1a1208" stroke="#c4861e" stroke-width="1"/>
+      <text x="80" y="61" font-family="serif" font-size="8" fill="#c4861e" text-anchor="middle" direction="rtl">عربية فول</text>
+      <!-- handle -->
+      <rect x="140" y="55" width="8" height="50" rx="3" fill="#4a2e0e"/>
+    </svg>
+  </div>
+
+  <!-- ═══ OLD CLOCK ═════════════════════════════════════ -->
+  <div class="float-item fi-clock">
+    <svg width="100" height="130" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- pedestal -->
+      <rect x="35" y="115" width="30" height="10" rx="2" fill="#3a2a14"/>
+      <rect x="42" y="105" width="16" height="12" fill="#4a3a1e"/>
+      <!-- case -->
+      <rect x="15" y="20" width="70" height="88" rx="8" fill="#2c1e0a" stroke="#c4861e" stroke-width="2.5"/>
+      <!-- arch top -->
+      <path d="M15 28 Q15 5 50 5 Q85 5 85 28" fill="#2c1e0a" stroke="#c4861e" stroke-width="2.5"/>
+      <!-- finial -->
+      <circle cx="50" cy="4" r="4" fill="#c4861e"/>
+      <!-- clock face -->
+      <circle cx="50" cy="55" r="28" fill="#f2e4c8" stroke="#c4861e" stroke-width="2"/>
+      <!-- hour marks -->
+      <line x1="50" y1="29" x2="50" y2="34" stroke="#2c1e0a" stroke-width="2"/>
+      <line x1="50" y1="76" x2="50" y2="81" stroke="#2c1e0a" stroke-width="2"/>
+      <line x1="24" y1="55" x2="29" y2="55" stroke="#2c1e0a" stroke-width="2"/>
+      <line x1="71" y1="55" x2="76" y2="55" stroke="#2c1e0a" stroke-width="2"/>
+      <!-- hands -->
+      <line x1="50" y1="55" x2="50" y2="36" stroke="#1a1208" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="50" y1="55" x2="65" y2="55" stroke="#1a1208" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="50" cy="55" r="2.5" fill="#b8422a"/>
+      <!-- pendulum window -->
+      <rect x="38" y="88" width="24" height="14" rx="4" fill="#1a1208" stroke="#c4861e" stroke-width="1.5"/>
+      <ellipse cx="50" cy="95" rx="7" ry="5" fill="#c4861e" opacity=".6"/>
+    </svg>
+  </div>
+
+  <!-- ═══ OLD BOOKS ═════════════════════════════════════ -->
+  <div class="float-item fi-book">
+    <svg width="120" height="100" viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- book 1 bottom -->
+      <rect x="5" y="70" width="110" height="22" rx="3" fill="#3a1a0a"/>
+      <rect x="5" y="70" width="8" height="22" rx="2" fill="#5c2a0e"/>
+      <line x1="5" y1="73" x2="115" y2="73" stroke="#c4861e" stroke-width=".8" opacity=".5"/>
+      <line x1="5" y1="89" x2="115" y2="89" stroke="#c4861e" stroke-width=".8" opacity=".5"/>
+      <!-- book 2 -->
+      <rect x="8" y="48" width="95" height="25" rx="3" fill="#5c3a1a"/>
+      <rect x="8" y="48" width="7" height="25" rx="2" fill="#7a5c2a"/>
+      <text x="50" y="64" font-size="6" fill="#c4861e" text-anchor="middle" font-family="serif" opacity=".7" direction="rtl">حكايات القاهرة</text>
+      <!-- book 3 -->
+      <rect x="12" y="28" width="80" height="23" rx="3" fill="#2c3a1a"/>
+      <rect x="12" y="28" width="6" height="23" rx="2" fill="#3a5c1e"/>
+      <!-- book 4 standing leaning -->
+      <g transform="translate(88,8) rotate(12)">
+        <rect x="0" y="0" width="18" height="60" rx="3" fill="#1a2a3a"/>
+        <rect x="0" y="0" width="5" height="60" rx="2" fill="#2a4a5c"/>
+        <line x1="0" y1="8" x2="18" y2="8" stroke="#c4861e" stroke-width=".7" opacity=".4"/>
+        <line x1="0" y1="52" x2="18" y2="52" stroke="#c4861e" stroke-width=".7" opacity=".4"/>
+      </g>
+      <!-- bookend ornament -->
+      <rect x="0" y="55" width="6" height="37" rx="1" fill="#c4861e" opacity=".6"/>
+    </svg>
+  </div>
+
+  <!-- ═══ VINTAGE CHAIR ═════════════════════════════════ -->
+  <div class="float-item fi-chair">
+    <svg width="100" height="130" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- back legs -->
+      <line x1="20" y1="70" x2="15" y2="125" stroke="#3a2a14" stroke-width="5" stroke-linecap="round"/>
+      <line x1="80" y1="70" x2="85" y2="125" stroke="#3a2a14" stroke-width="5" stroke-linecap="round"/>
+      <!-- seat -->
+      <rect x="10" y="62" width="80" height="14" rx="5" fill="#4a2e0e" stroke="#c4861e" stroke-width="1.5"/>
+      <!-- seat cushion -->
+      <rect x="14" y="58" width="72" height="10" rx="4" fill="#7a3a1e"/>
+      <!-- front legs -->
+      <line x1="22" y1="74" x2="20" y2="125" stroke="#3a2a14" stroke-width="5" stroke-linecap="round"/>
+      <line x1="78" y1="74" x2="80" y2="125" stroke="#3a2a14" stroke-width="5" stroke-linecap="round"/>
+      <!-- back rest -->
+      <rect x="18" y="10" width="64" height="54" rx="6" fill="#4a2e0e" stroke="#c4861e" stroke-width="1.5"/>
+      <!-- back rest detail -->
+      <rect x="26" y="18" width="48" height="38" rx="4" fill="#2c1e0a"/>
+      <!-- carved ornament in backrest -->
+      <ellipse cx="50" cy="37" rx="16" ry="12" fill="none" stroke="#c4861e" stroke-width="1" opacity=".6"/>
+      <path d="M34 37 Q50 25 66 37 Q50 49 34 37" fill="none" stroke="#c4861e" stroke-width=".8" opacity=".5"/>
+      <!-- top rail -->
+      <rect x="15" y="6" width="70" height="10" rx="5" fill="#3a2a14" stroke="#c4861e" stroke-width="1.5"/>
+      <!-- rungs -->
+      <line x1="20" y1="100" x2="80" y2="100" stroke="#3a2a14" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- ═══ PHOTO FRAME 1 (top left) ═════════════════════ -->
+  <div class="float-item fi-frame1">
+    <div class="old-photo" style="width:190px;height:240px;">
+      <img src="images/westb.jpg" style="height:240px;">
+      <div class="ph-label">وسط البلد — ١٩٦٠</div>
+    </div>
+  </div>
+
+  <!-- ═══ PHOTO FRAME 2 (upper right) ═════════════════= -->
+  <div class="float-item fi-frame2">
+    <div class="old-photo" style="width:180px;height:230px;">
+      <img src="images/oldc.jpg" style="height:230px;">
+      <div class="ph-label">القاهرة القديمة</div>
+    </div>
+  </div>
+
+  <!-- ═══ PHOTO FRAME 3 (lower left) ══════════════════= -->
+  <div class="float-item fi-frame3">
+    <div class="old-photo" style="width:190px;height:230px;">
+      <img src="images/elnas.jpg" style="height:240px;">
+      <div class="ph-label">مستشفى الناس</div>
+    </div>
+  </div>
+
+  <!-- ═══ VINTAGE TICKETS ═══════════════════════════════ -->
+  <div class="float-item fi-ticket1">
+    <div class="vintage-ticket">Cairo · Est. 1952</div>
+  </div>
+  <div class="float-item" style="top:48%;left:1%;transform:rotate(-4deg)">
+    <div class="vintage-ticket ar-tick">حكايات حقيقية</div>
+  </div>
+  <div class="float-item fi-ticket2">
+    <div class="vintage-ticket">Issue No. 2 · المدرسة المنارة</div>
+  </div>
+  <div class="float-item" style="bottom:38%;right:1%;transform:rotate(3deg)">
+    <div class="vintage-ticket ar-tick">أصوات من الزمن الجميل</div>
+  </div>
+
+  <!-- ═══ DECORATIVE LINES ═══════════════════════════════ -->
+  <div class="deco-vline" style="height:80px;top:28%;left:16%"></div>
+  <div class="deco-hline" style="width:60px;top:35%;left:12%"></div>
+  <div class="deco-vline" style="height:60px;bottom:25%;right:16%"></div>
+  <div class="deco-hline" style="width:50px;bottom:35%;right:12%"></div>
+
+  <!-- ═══ HERO CENTRAL CONTENT ════════════════════════════ -->
+  <div class="hero-center">
+    <div class="hero-eyebrow" style="font-size:12px; margin-bottom:35px;">Manara School · ٢٠٢٦–٢٠٢٥</div>
+    <h1 class="hero-title-ar" style="direction:ltr;">Voices of<em> مصر</em></h1>
+    <div class="hero-desc-ar" style="font-size:25px; margin-top:25px; margin-bottom:-20px;">كل شارع له حكاية</div>
+    <div class="hero-ornament"><span>✦</span></div>
+    <p class="hero-desc-ar">
+      مشروع توثيق الحكايات الإنسانية في مصر <br>
+      نستمع، نوثّق، ونشارك الأصوات التي لا تُسمع
+    </p>
+    <a class="hero-cta" onclick="showPage('stories');return false">اقرأ الحكايات ←</a>
+  </div>
+
+</div><!-- /hero-collage -->
+
+<!-- torn edge into content -->
+<div class="torn-edge"></div>
+
+<!-- ─── WHO WE ARE ──────────────────────────────────────── -->
+<div class="sec">
+  <div class="sec-label" style="font-size:15px;">Who We Are · من نحن</div>
+
+  <div class="who-we-layout">
+
+    <!-- Left: text + quote -->
+    <div class="who-we-text">
+      <h2 class="sec-heading-ar" style="margin-bottom:1.2rem">ده مش مجرد مشروع، <br>ده واجب أخلاقي</h2>
+      <div class="sec-body" style="margin-bottom:1.8rem">
+        <p style="margin-bottom:10px;">أصوات مصر مشروع بيرأسه طلاب منارة بالجونة، بيخرجوا من الفصل ويطلعوا يستكشفوا شوارع وقهاوي الأحياء المصرية، وبيوثقوا حكايات الناس.</p>
+        <p>احنا بنؤمن أن كل إنسان ليه قصة تستحق تتحكي. مش لازم تبقى مبهرة، مش لازم تبقى "غير متوقعة،" كل صوت مميز لأنه صاحب صاحبه.</p>
+      </div>
+      <div class="pull-quote">
+        <p>«الناس العاديون يحملون تواريخ استثنائية. مهمتنا هي فقط أن نُصغي»</p>
+        <span class="attr">— فلسفة المشروع · Course Philosophy</span>
+      </div>
+    </div>
+
+    <!-- Right: tilted short video -->
+    <div class="who-we-video">
+      <div class="voe-short-frame">
+        <div class="voe-short-inner">
+          <video class="voe-video" id="whoWeAreVideo" src="images/intro.mov" preload="metadata" playsinline></video>
+          <div class="voe-overlay" id="whoWeAreOverlay">
+            <div class="voe-overlay-bg"></div>
+            <div class="voe-play-btn" onclick="voePlay()">
+              <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="30" r="29" stroke="#c4861e" stroke-width="1.5" opacity=".8"/>
+                <polygon points="24,18 44,30 24,42" fill="#c4861e"/>
+              </svg>
+            </div>
+            <div class="voe-overlay-label">
+              <span class="voe-ol-ar">شاهد الفيديو</span>
+              <span class="voe-ol-en">Watch the film</span>
+            </div>
+          </div>
+          <div class="voe-controls" id="whoWeAreControls">
+            <button class="voe-btn" onclick="voeToggle()" id="voePlayPause">
+              <svg class="ico-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21" fill="currentColor"/></svg>
+              <svg class="ico-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18" fill="currentColor"/><rect x="15" y="3" width="4" height="18" fill="currentColor"/></svg>
+            </button>
+            <div class="voe-progress-wrap" onclick="voeSeek(event)">
+              <div class="voe-progress-bar"><div class="voe-progress-fill" id="voeProgressFill"></div></div>
+            </div>
+            <span class="voe-time" id="voeTime">0:00</span>
+            <button class="voe-btn" onclick="voeMute()">
+              <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3z" fill="currentColor"/><path d="M16.5 12c0-1.77-1-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" fill="currentColor"/></svg>
+            </button>
+            <button class="voe-btn" onclick="voeFullscreen()">
+              <svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" fill="currentColor"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="voe-short-label">
+          <span>أصوات مصر · Voices of Egypt</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="ornament">— ✦ ✦ ✦ —</div>
+
+<div class="rtl-carousel-container" style="overflow: hidden !important; position: relative !important; width: 100% !important; padding: 20px 0 !important; clear: both !important; direction: rtl !important;">
+    <div class="rtl-carousel-track" style="display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; width: max-content !important;">
+        
+        <div class="rtl-slide"><img src="images/img1.webp" alt="1"></div>
+        <div class="rtl-slide"><img src="images/img2.webp" alt="2"></div>
+        <div class="rtl-slide"><img src="images/img3.webp" alt="3"></div>
+        <div class="rtl-slide"><img src="images/img4.jpeg" alt="4"></div>
+        <div class="rtl-slide"><img src="images/img5.jpeg" alt="5"></div>
+        <div class="rtl-slide"><img src="images/img6.jpeg" alt="6"></div>
+        <div class="rtl-slide"><img src="images/img7.webp" alt="7"></div>
+        <div class="rtl-slide"><img src="images/img8.webp" alt="8"></div>
+        
+        <div class="rtl-slide"><img src="images/img1.webp" alt="1"></div>
+        <div class="rtl-slide"><img src="images/img2.webp" alt="2"></div>
+        <div class="rtl-slide"><img src="images/img3.webp" alt="3"></div>
+        <div class="rtl-slide"><img src="images/img4.jpeg" alt="4"></div>
+        <div class="rtl-slide"><img src="images/img5.jpeg" alt="5"></div>
+        <div class="rtl-slide"><img src="images/img6.jpeg" alt="6"></div>
+        <div class="rtl-slide"><img src="images/img7.webp" alt="7"></div>
+        <div class="rtl-slide"><img src="images/img8.webp" alt="8"></div>
+
+    </div>
+</div>
+
+<!-- ─── THE INSPIRATION (dark) ─────────────────────────── -->
+<div class="dark-band">
+  <div class="sec" style="padding-top:0;padding-bottom:0">
+    <div class="sec-label" style="font-size:15px;color:var(--gold)">الأساس · The Foundation</div>
+    <div class="two-col">
+      <div>
+        <h2 class="sec-heading-ar"><em>اتعرف علينا</em></h2>
+        <div class="sec-heading-en" style="color:var(--aged)">Born from a global storytelling movement</div>
+        <div class="sec-body">
+          <p>مستوحى من Humans of New York، أصوات مصر بيهدف إنه يوصل الأصوات المصرية في كلّ مكان. مؤمنين إن كل مصري عنده حكاية تستاهل تتحكي. كل شخص عنده تجاربه وأفكاره وتحدياته وأحلامه اللي بتخليه مختلف ومميز. أصوات مصر موجودة عشان توصل أصوات الناس، خصوصًا الأصوات اللي ساعات مبتتسمعش بالشكل الكافي.</p>
+          <p>عشان كل صوت مهم.
+وعشان كل حكاية ليها قيمة.
+وعشان مصر هي ناسها.
+</p>
+        </div>
+        <div class="pull-quote">
+          <p>«ما بين الأسطر في حياة كل إنسان قصة تستحق أن تُحكى»</p>
+          <span class="attr">Between every life's lines is a story worth telling</span>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:1.5rem;align-items:flex-end">
+        <div class="inspo-photo" style="width:220px;height:280px;transform:rotate(2deg)">
+          <img src="images/hony.jpg" height="280px"></svg>
+          <div class="lbl" style="font-size:11px;">Humans of NY inspiration</div>
+        </div>
+        <div class="inspo-photo" style="width:240px;height:280px;transform:rotate(-3deg)">
+          <img src="images/cairost.jpg" style="height:308px;">
+          <div class="lbl" style="font-size:11px;">Cairo street portrait</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── GOALS ───────────────────────────────────────────── -->
+<div class="sec">
+  <div class="sec-label" style="font-size:15px;">Our Goals · أهدافنا</div>
+  <h2 class="sec-heading-ar">بنبني ايه مع بعض؟</h2>
+  <div class="sec-heading-en">What we are building together</div>
+  <div class="goal-grid" style="background:var(--charcoal);padding:2rem;direction:rtl">
+    <div class="goal-card" data-num="١">
+      <h3>تطوير مهارات التوثيق</h3>
+      <p>الطلاب بيتعلموا إزاي يقدروا يعملوا مقابلة، يكتبوا، يصوروا، ويسردوا قصص من أرض الواقع في المجتمعات المصرية</p>
+    </div>
+    <div class="goal-card" data-num="٢">
+      <h3>المحافظة على التاريخ الحي</h3>
+      <p>هدف الطلاب الأساسي إنهم يتعلموا إزاي يحافظوا على الصوت المصري المعاصر من غير تعديل لأن كل صوت فريد من غير زينة</p>
+    </div>
+    <div class="goal-card" data-num="٣">
+      <h3>بناء التعاطف الإنساني</h3>
+      <p>كلّ إنسان ليه قصة وان احنا نسمعها ممكن يغيّر طريقة تفكيرنا عن الدنيا، وبيخلينا نعرف إن كل قصة معقّدة بطريقتها شبه بتاعتنا. وقتها نقدر نبني تعاطف حقيقي</p>
+    </div>
+    <div class="goal-card" data-num="٤">
+      <h3>المشاركة الواسعة</h3>
+      <p>احنا بننشر قصصنا على وسائل التواصل الإجتماعي  عشان نوصل كل صوت لأكبر جمهور ممكن</p>
+    </div>
+    <div class="goal-card" data-num="٥">
+      <h3>بناء مجتمع مترابط</h3>
+      <p>لما نقدر نتعاطف مع الناس إللي حوالينا ونعرف إن كلّنا شبه بعض في تعقيدات حياتنا، بنحس ببعض ونقدر نبني مجتمع مترابط حقيقي</p>
+    </div>
+  </div>
+</div>
+
+<!-- second torn edge -->
+<div class="torn-edge dark" style="transform:scaleY(-1)"></div>
+
+</div><!-- /home -->
+
+<!-- ══════════════════════════════════════════════════════════
+     STORIES PAGE
+══════════════════════════════════════════════════════════════ -->
+<div id="stories" class="page">
+<div class="stories-hdr">
+  <div style="font-family:'Special Elite',serif;font-size:.65rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;direction:ltr">The Archive · الأرشيف</div>
+  <h1>الحكايات <em>والأصوات</em></h1>
+  <div class="en-sub">Stories &amp; Voices · Voices of Egypt</div>
+</div>
+
+<div class="filter-bar" style="margin-top:2.5rem;max-width:900px;margin-left:auto;margin-right:auto;">
+  <button class="filter-btn active" onclick="filterStories('all',this)">All · الكل</button>
+  <button class="filter-btn" onclick="filterStories('thinking',this)">Thinking Critically and Solving Problems</button>
+  <button class="filter-btn" onclick="filterStories('integrity',this)">Acting with Integrity</button>
+  <button class="filter-btn" onclick="filterStories('accountability',this)">Taking Personal Accountability</button>
+  <button class="filter-btn" onclick="filterStories('engaging',this)">Engaging with the World Me</button>
+  <button class="filter-btn" onclick="filterStories('collaborating',this)">Collaborating with Others</button>
+  <button class="filter-btn" onclick="filterStories('passions',this)">Pursuing Passions & Purpose</button>
+</div>
+
+<div class="stories-grid" id="storiesGrid">
+  <!-- Stories are loaded from Airtable by script.js -->
+  <div style="grid-column:1/-1;text-align:center;padding:4rem 0;color:var(--faded)">
+    <div style="font-family:'Cairo',sans-serif;font-size:1rem">جارٍ التحميل…</div>
+    <div style="font-family:'Special Elite',serif;font-size:.7rem;letter-spacing:.15em;margin-top:.5rem">Loading stories</div>
+  </div>
+</div>
+</div><!-- /stories -->
+
+<!-- ══════════════════════════════════════════════════════════
+     TEAM PAGE
+══════════════════════════════════════════════════════════════ -->
+<div id="team" class="page">
+<div class="team-hdr">
+  <div style="font-family:'Special Elite',serif;font-size:.65rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;direction:ltr">The People Behind the Stories</div>
+  <h1>فريقنا</h1>
+  <div class="en-sub">Our Team · Voices of Egypt</div>
+</div>
+
+<div class="team-sec">
+  <!-- FACULTY -->
+  <div class="team-sec-title">المشرفون والأساتذة</div>
+  <div class="team-sec-sub">Faculty &amp; Advisors · الموجّهون خلف المشروع</div>
+  <div class="adults-grid">
+    <div class="adult-card">
+      <div class="photo-wrap"><div class="photo-frame"><img src="images/laila.jpg" style="height: 180px;"></div></div>
+      <h3>ليلى فريد</h3><div class="role">Course Director · مدير المشروع</div>
+    </div>
+    <div class="adult-card">
+      <div class="photo-wrap"><div class="photo-frame"><img src="images/lara.jpg" style="height: 160px;"></div></div>
+      <h3>لارا ديسي</h3><div class="role">Course Director · مدير المشروع</div>
+    </div>
+    <div class="adult-card">
+      <div class="photo-wrap"><div class="photo-frame"><img src="images/hamzah.webp" style="height: 190px;"></div></div>
+      <h3>حمزة عبادي</h3><div class="role">Course Director · مدير المشروع</div>
+    </div>
+  </div>
+  <div class="ornament">— ✦ ✦ ✦ —</div>
+
+  <!-- STUDENTS -->
+  <div class="team-sec-title" style="margin-top:1rem">طلابنا - رواة القصص</div>
+  <div class="team-sec-sub">Student Storytellers · 2025–2026</div>
+  <div class="students-grid">
+    <div class="student-card"><div class="sphoto"><img src="images/dova.jpg" style="height: 165px;"></div><h4>David Wagih</h4></h4><div class="grade">Grade 9</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/sofia.jpeg" style="height: 185px;"></div><h4>Sofia Aziz</h4><div class="grade">Grade 9</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/mariam.jpg" style="height: 165px;"></div><h4>Mariam Aboushady</h4><div class="grade">Grade 9</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/tony.jpg" style="height: 125px;"></div><h4>Tony Samir</h4><div class="grade">Grade 10</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/sandy.jpg" style="height: 165px;"></div><h4>Sandy Abdullah</h4><div class="grade">Grade 10</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/maria.jpg" style="height: 125px;"></div><h4>Maria Ashraf</h4><div class="grade">Grade 10</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/salma.jpg" style="height: 165px;"></div><h4>Salma Ali El Dien</h4><div class="grade">Grade 10</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/yasso.jpg" style="height: 165px;"></div><h4>Yasmine Abdelrahman</h4><div class="grade">Grade 10</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/barthy.webp" style="height: 165px";></div><h4>Barthenos Amgad</h4><div class="grade">Grade 10</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/andrew.jpg" style="height: 165px;"></div><h4>Andrew Shafik</h4><div class="grade">Grade 10</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/tommy.jpg" style="height: 125px;"></div><h4>Tommy Sedky</h4><div class="grade">Grade 10</div></div>
+    <div class="student-card"><div class="sphoto"><img src="images/lauren.jpg" style="height: 165px;"></div><h4>Lauren Boshra</h4></h4><div class="grade">Grade 10</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ══ FOOTER ════════════════════════════════════════════════ -->
+<footer>
+  <div>
+    <div class="f-ar">أصوات مصر</div>
+    <div class="f-en">Voices of Egypt</div>
+  </div>
+  <div class="f-copy" style="color:var(--cream);">Manara School · 2025–2026<br><a href="https://www.instagram.com/voices.of.egypt?igsh=Y29xbXhjd3NwbzV4" style="color:var(--cream);">Follow Our Instagram</a></div>
+</footer>
+<script src="script.js"></script>
+<script>
+// ── VOE Video Player ─────────────────────────────────────
+const voeVid      = document.getElementById('whoWeAreVideo');
+const voeOverlay  = document.getElementById('whoWeAreOverlay');
+const voeFill     = document.getElementById('voeProgressFill');
+const voeTimeEl   = document.getElementById('voeTime');
+const voePlayPause= document.getElementById('voePlayPause');
+
+function voeFmt(s){
+  const m=Math.floor(s/60),sec=Math.floor(s%60);
+  return m+':'+(sec<10?'0':'')+sec;
+}
+function voePlay(){
+  voeOverlay.classList.add('hidden');
+  voeVid.play();
+  voePlayPause.querySelector('.ico-play').style.display='none';
+  voePlayPause.querySelector('.ico-pause').style.display='';
+}
+function voeToggle(){
+  if(voeVid.paused){
+    voeVid.play();
+    voePlayPause.querySelector('.ico-play').style.display='none';
+    voePlayPause.querySelector('.ico-pause').style.display='';
+  } else {
+    voeVid.pause();
+    voePlayPause.querySelector('.ico-play').style.display='';
+    voePlayPause.querySelector('.ico-pause').style.display='none';
+  }
+}
+function voeMute(){
+  voeVid.muted=!voeVid.muted;
+}
+function voeSeek(e){
+  const bar=e.currentTarget;
+  const ratio=e.offsetX/bar.offsetWidth;
+  voeVid.currentTime=ratio*voeVid.duration;
+}
+function voeFullscreen(){
+  if(voeVid.requestFullscreen) voeVid.requestFullscreen();
+  else if(voeVid.webkitRequestFullscreen) voeVid.webkitRequestFullscreen();
+}
+voeVid.addEventListener('timeupdate',()=>{
+  if(!voeVid.duration) return;
+  voeFill.style.width=(voeVid.currentTime/voeVid.duration*100)+'%';
+  voeTimeEl.textContent=voeFmt(voeVid.currentTime)+' / '+voeFmt(voeVid.duration);
+});
+voeVid.addEventListener('ended',()=>{
+  voeOverlay.classList.remove('hidden');
+  voePlayPause.querySelector('.ico-play').style.display='';
+  voePlayPause.querySelector('.ico-pause').style.display='none';
+  voeFill.style.width='0%';
+});
+</script>
+
+</body>
+</html>
